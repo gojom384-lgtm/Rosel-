@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-noir text-cream font-body antialiased;
+  }
+  ::selection {
+    @apply bg-gold-500 text-noir;
+  }
+  ::-webkit-scrollbar {
+    width: 9px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0a08;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #8a6a34;
+    border-radius: 8px;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden bg-gold-500 px-8 py-3.5 text-[11px] font-medium uppercase tracking-widest2 text-noir transition-all duration-500 hover:bg-gold-400 hover:shadow-[0_0_40px_rgba(201,164,92,0.35)];
+  }
+  .btn-outline-gold {
+    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden border border-gold-600/60 px-8 py-3.5 text-[11px] font-medium uppercase tracking-widest2 text-gold-300 transition-all duration-500 hover:border-gold-400 hover:bg-gold-500/10 hover:text-gold-200;
+  }
+  .gold-text {
+    @apply bg-gradient-to-r from-gold-600 via-gold-300 to-gold-600 bg-clip-text text-transparent;
+  }
+  .input-lux {
+    @apply w-full border border-noir-line/60 bg-noir-soft/60 px-4 py-3 text-sm text-cream placeholder:text-cream/30 outline-none transition-all duration-300 focus:border-gold-500/70 focus:bg-noir-soft focus:shadow-[0_0_0_1px_rgba(201,164,92,0.3)];
+  }
+  .section-label {
+    @apply text-[11px] font-medium uppercase tracking-widest2 text-gold-400;
+  }
+  .hairline {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-gold-600/50 to-transparent;
+  }
+  .card-lux {
+    @apply relative overflow-hidden border border-noir-line/50 bg-noir-card transition-all duration-700 hover:border-gold-600/40 hover:shadow-[0_20px_60px_rgba(0,0,0,0.6)];
+  }
+}
+
+@layer utilities {
+  .perspective-1200 {
+    perspective: 1200px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+  .text-shadow-lux {
+    text-shadow: 0 2px 30px rgba(0, 0, 0, 0.8);
+  }
+}
